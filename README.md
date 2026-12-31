@@ -59,7 +59,7 @@ Project-defined risk levels:
 - GRC Documentation
 
 ### Project Files
--[Excel Assessment Workbook](ShopEase_DPDP_Compliance_Assessment_01.xlsx)
+- [Excel Assessment Workbook](ShopEase_DPDP_Compliance_Assessment_01.xlsx)
 - [Project Summary PDF](ShopEase_DPDP_Project_Summary.pdf)
 
 ### Disclaimer
