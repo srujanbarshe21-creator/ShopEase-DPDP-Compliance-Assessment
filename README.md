@@ -60,7 +60,7 @@ Project-defined risk levels:
 
 ### Project Files
 - [Download Excel Assessment Workbook](https://github.com/srujanbarshe21-creator/ShopEase-DPDP-Compliance-Assessment/raw/refs/heads/main/ShopEase_DPDP_Compliance_Assessment_01.xlsx)
-- [Project Summary PDF](ShopEase_DPDP_Project_Summary.pdf)
+- [View Project Summary PDF](ShopEase_DPDP_Project_Summary.pdf)
 
 ### Disclaimer
 This is a simulated learning and portfolio project based on a fictional organisation. It is not a real company audit, legal opinion, certification, or verified compliance assessment. Company-specific systems, vendors, controls, and risk ratings are scenario-based or pending verification.
